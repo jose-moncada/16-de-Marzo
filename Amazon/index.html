@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="./styleAmazon.css">
+    <link rel="icon" href="https://tse3.mm.bing.net/th/id/OIP.3LnIV1MEYIIESkTBW3rCgAHaFU?rs=1&pid=ImgDetMain&o=7&rm=3">
+</head>
+<body>
+    <div class="header">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.3LnIV1MEYIIESkTBW3rCgAHaFU?rs=1&pid=ImgDetMain&o=7&rm=3" alt="logo Amazon" height="50px">
+        <h1>Hola, bienvenido a ¡Amazon!</h1>
+        <button>🛒 Carrito</button>
+    </div>
+    <div class="productos">
+        <div class="producto">
+            <h2>Celular Kalley Black Z2 256GB Negro</h2>
+            <img src="https://www.kalley.com.co/medias/7705946476331-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wxMTgyMnxpbWFnZS93ZWJwfGFEVXdMMmhsWWk4eE5UTXhNRGs1T0RjNU9ETTJOaTgzTnpBMU9UUTJORGMyTXpNeFh6QXdNVjgzTlRCWGVEYzFNRWd8ZGY3OTlmZWU5MGU5NjliMTVmMWMzMDI0Njc2ZDFkYzA0YWRkZDAxYzlhZGI1ZTgyZmJhYWIxNmZlMDVlY2ZkOQ" alt="cel" height="150px">
+            <h3>$569.990,00</h3>
+            <button class="addToCar" onclick="add(1)">🛒 Añadir al carrito</button>
+        </div>
+        <div class="producto">
+            <h2>Portátil Asus ProArt Go Pro Edition (HN7306EAC-LX044W)</h2>
+            <img src="https://co.store.asus.com/media/catalog/product/e/s/eshop_hn7306eac-lx048w_6_1.png?width=439&height=439&store=es_CO&image-type=image" alt="laptop" height="150px">
+            <h3>$15.199.990,00</h3>
+            <button class="addToCar" onclick="add(2)">🛒 Añadir al carrito</button>
+        </div>
+        <div class="producto">
+            <h2>TV KALLEY 32" Pulgadas 80 cm K-RTV32HD Smart TV Roku TV </h2>
+            <img src="https://www.kalley.com.co/medias/7705946478663-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wxOTEwMHxpbWFnZS93ZWJwfGFEaGpMMmhqWWk4eE5EVTVOamMzTURNNU9ESXpPQzgzTnpBMU9UUTJORGM0TmpZelh6QXdNVjgzTlRCWGVEYzFNRWd8NmQ5MmE2OTEzM2M2NGNkM2I3NGFmMTQzMGE3NzFlYTViMmRhZmY0NWIxYzNkOGNjOTczMThkY2JkMTIzN2QzZA" alt="tv" height="150px">
+            <h3>$569.990,00</h3>
+            <button class="addToCar" onclick="add(3)">🛒 Añadir al carrito</button>
+        </div>
+        <div class="producto">
+            <h2>Libro Gente normal</h2>
+            <img src="https://images.cdn1.buscalibre.com/fit-in/360x360/4d/a7/4da7e19deb4b36d4a02d87fe2ef16e9e.jpg" alt="" height="150px">
+            <h3>$38.490,00</h3>
+            <button class="addToCar" onclick="add(4)">🛒 Añadir al carrito</button>
+        </div>
+        <div class="producto">
+            <h2>Xbox Series X</h2>
+            <img src="https://cms-assets.xboxservices.com/assets/bc/40/bc40fdf3-85a6-4c36-af92-dca2d36fc7e5.png?n=642227_Hero-Gallery-0_A1_857x676.png" alt="xbox series X" height="150px">
+            <h3>$3.099.990,00</h3>
+            <button class="addToCar" onclick="add(5)">🛒 Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="header" id="header2">
+        <h2>Productos que podrian interesarte segun tu selección anterior</h2>
+    </div>
+    <div class="productos" id="recomendacion">
+        
+    </div>
+    <script src="./amazon.js"></script>
+</body>
+</html>
