@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMax</title>
+    <link rel="stylesheet" href="./styleCineMax.css">
+    <link rel="icon" href="./archiv/logo.png">
+</head>
+<body>
+    <div class="bienvenido">
+        <img id="logo" src="./archiv/logo complet.png" alt="logo CineMax">
+        <h1>Hola, bienvenido a CineMax</h1>
+    </div>
+    <div class="nuevo">
+        <h3>Ingresa tus datos:</h3>
+        <input type="text" placeholder="Nombre" id="nombre">
+        <input type="number" placeholder="Edad" id="edad">
+        <div class="nuevosDatos">
+            <p>Califica el genero de pelicula de 1 a 5</p>
+            <label>Acción:</label>
+            <input type="number" id="accion">
+            <label>Comedia: </label>
+            <input type="number" id="comedia">
+            <label>Drama: </label>
+            <input type="number" id="drama">
+            <label>Ciencia Ficción: </label>
+            <input type="number" id="cf">
+            <label>Terror: </label>
+            <input type="number" id="terror">
+        </div>
+        <button onclick="recomendar()">Ver mi género favorito</button>
+        <p id="resultado"></p>
+    </div>
+    <div class="contenido">
+        <h2>Sistema de recomendación CineMax</h2>
+        <h3>Selecciona un usuario ya registrado:</h3>
+        <select id="usuario">
+            <option selected>Seleccione</option>
+            <option value="Ana">Ana</option>
+            <option value="Luis">Luis</option>
+            <option value="Marta">Marta</option>
+            <option value="Juan">Juan</option>
+            <option value="Sara">Sara</option>
+        </select>
+
+        <button onclick="ver()">Ver género favorito</button>
+        <p id="traer"></p>
+    </div>
+    <script src="./cinemax.js"></script>
+</body>
+</html>

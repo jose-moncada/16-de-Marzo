@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+    background-color: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+h1, h2, h4, h5{
+    margin: 0;
+}
+
+button{
+    height: 30px;
+    width: 80px;
+    border: 1px black solid;
+    background-color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 100ms;
+}
+
+button:hover{
+    height: 33px;
+    width: 88px;
+    transition: 100ms;
+}
+
+.productos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 20px;
+}
+
+.producto{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 0 0 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.addToCar{
+    width: 150px;
+}
+
+.addToCar:hover{
+    width: 165px;
+}
+
+#header2{
+    justify-content: center;
+}
